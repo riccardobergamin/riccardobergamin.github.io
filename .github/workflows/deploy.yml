@@ -8,6 +8,7 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
+      - "_plugins/**"
       - "_scripts/**"
       - "**.bib"
       - "**.html"
@@ -37,6 +38,7 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
+      - "_plugins/**"
       - "_scripts/**"
       - "**.bib"
       - "**.html"
@@ -89,6 +91,8 @@ jobs:
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
       - name: Install and Build 🔧
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert

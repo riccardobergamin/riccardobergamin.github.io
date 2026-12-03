@@ -552,10 +552,59 @@ footer.sticky-bottom {
 
 // Repositories
 
+.repo {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   .repo {
+    width: 50%;
     max-width: 50%;
   }
+}
+
+.repository-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 150px;
+  padding: 16px;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  text-decoration: none !important;
+  transition: border-color 0.2s ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-text-color);
+  }
+}
+
+.repository-card-title {
+  color: #0969da;
+  font-size: 0.95rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+html[data-theme="dark"] .repository-card-title {
+  color: #58a6ff;
+}
+
+.repository-card-description {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.repository-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
 }
 
 // Blog

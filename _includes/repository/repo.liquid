@@ -1,45 +1,42 @@
-{% assign repo_url = include.repository | split: '/' %}
+{% assign metadata = site.data.repository_metadata[include.repository] %}
 
-{% if site.data.repositories.github_users contains repo_url.first %}
-  {% assign show_owner = false %}
-{% else %}
-  {% assign show_owner = true %}
-{% endif %}
+<div class="repo p-2">
+  <a class="repository-card"
+     href="https://github.com/{{ include.repository }}">
 
-{% assign lang = site.lang | split: '-' | first %}
+    <div class="repository-card-title">
+      <i class="fa-brands fa-github"></i>
+      {{ include.repository }}
+    </div>
 
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
-{% endcase %}
+    {% if metadata.description %}
+      <div class="repository-card-description">
+        {{ metadata.description | escape }}
+      </div>
+    {% endif %}
 
-{% if include.description_lines_count %}
-  {% assign max_lines = include.description_lines_count %}
-{% elsif site.data.repositories.repo_description_lines_max %}
-  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
-{% else %}
-  {% assign max_lines = 2 %}
-{% endif %}
+    <div class="repository-card-footer">
+      {% if metadata.language %}
+        <span>
+          <i class="fa-solid fa-code"></i>
+          {{ metadata.language | escape }}
+        </span>
+      {% endif %}
 
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="only-light w-100"
-      alt="{{ include.repository }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}&v=2"
-    >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.repository }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}&v=2"
-    >
+      {% if metadata.stars %}
+        <span>
+          <i class="fa-regular fa-star"></i>
+          {{ metadata.stars }}
+        </span>
+      {% endif %}
+
+      {% if metadata.forks %}
+        <span>
+          <i class="fa-solid fa-code-fork"></i>
+          {{ metadata.forks }}
+        </span>
+      {% endif %}
+    </div>
+
   </a>
 </div>
