@@ -11,14 +11,14 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "A list of publications, updated regularly.",
+          description: "Selected scientific publications in computational genomics and theoretical physics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "Selected projects in mathematical modeling, probabilistic inference, and applied data science across football analytics and computational genomics.",
+          description: "Selected data science projects across football analytics and computational genomics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -72,7 +72,7 @@ ninja.data = [{
               window.location.href = "/projects/ORGANOIDS.html";
             },},{id: "projects-population-epigenetics-pepi-in-cancer-evolution",
           title: 'Population Epigenetics (PEPI) in Cancer Evolution',
-          description: "Integrating population epigenetics and phenotypic plasticity to study tumour evolution",
+          description: "A probabilistic framework for studying clonal selection and phenotypic plasticity in cancer evolution",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PEPI.html";
             },},{id: "projects-possession-risk-estimate-from-spatio-temporal-state-press",
