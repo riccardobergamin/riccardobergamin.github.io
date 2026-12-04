@@ -6,7 +6,7 @@
     "email": "ric.b.91@gmail.com",
     "phone": "",
     "url": "",
-    "summary": "Data Scientist with a PhD in Theoretical Physics and experience developing mathematical, probabilistic, and statistical models for complex data-driven problems. My research background combines Bayesian inference, stochastic modelling, machine learning, and scientific software development, with applications in computational genomics and translational cancer research. More recently, I have developed an interest in football analytics, applying quantitative methods to event and tracking data. Interested in research-driven opportunities where mathematical modelling and data science can contribute to understanding complex systems and solving practical problems.",
+    "summary": "Data Scientist with a PhD in Theoretical Particle Physics and experience in computational research across physics and cancer genomics. Skilled in mathematical modelling, Bayesian inference, and machine learning, with a strong aptitude for analytical problem-solving. My approach combines scientific reasoning, quantitative modelling, and data-driven analysis to understand complex phenomena and develop effective solutions. Motivated by translating scientific expertise into practical insights and real-world impact.",
     "location": {
       "address": "",
       "postalCode": "35016",
@@ -14,7 +14,18 @@
       "countryCode": "IT",
       "region": ""
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "riccardobergamin",
+        "url": "https://github.com/riccardobergamin"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Riccardo Bergamin",
+        "url": "https://www.linkedin.com/in/riccardo-bergamin-5bb456371/"
+      }
+    ]
   },
   "work": [
     {
@@ -55,7 +66,7 @@
     {
       "institution": "Imperial College London, London",
       "area": "Theoretical Physics",
-      "studyType": "Visiting MSc Student",
+      "studyType": "Visiting Master Student",
       "startDate": "2014-09-01",
       "endDate": "2015-09-01",
       "score": "",
@@ -82,33 +93,33 @@
   ],
   "skills": [
     {
-      "name": "Mathematical & Statistical Modelling",
+      "name": "Mathematical Modelling",
       "level": "",
       "keywords": [
-        "Bayesian inference and probabilistic modelling",
-        "Stochastic processes",
-        "Statistical learning and machine learning",
-        "Probabilistic programming (Pyro, Stan)",
-        "Mathematical modelling and numerical methods"
+        "Mathematical modelling",
+        "Stochastic processes and stochastic calculus",
+        "Numerical methods and optimisation"
       ]
     },
     {
-      "name": "Data Science",
+      "name": "Machine Learning & Data Science",
       "level": "",
       "keywords": [
+        "Bayesian inference (Hamiltonian Monte Carlo, variational inference)",
+        "Supervised and unsupervised learning",
+        "Gradient boosting and ensemble methods",
         "High-dimensional data analysis",
-        "Model validation and benchmarking",
-        "Data visualisation (matplotlib, seaborn, ggplot2)",
-        "Reproducible computational workflows"
+        "Data visualisation"
       ]
     },
     {
-      "name": "Programming & Computational Tools",
+      "name": "Programming & Scientific Computing",
       "level": "",
       "keywords": [
-        "Python (NumPy, pandas, scikit-learn, PyTorch)",
+        "Python (NumPy, pandas, SciPy, scikit-learn, PyTorch)",
         "R (tidyverse, Bioconductor)",
-        "Bash / Shell scripting"
+        "Probabilistic programming (Pyro, Stan)",
+        "Git and Bash"
       ]
     },
     {

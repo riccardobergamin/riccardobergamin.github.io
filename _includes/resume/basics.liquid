@@ -1,10 +1,8 @@
 <table class="table table-cv table-sm table-borderless table-responsive table-cv-map">
   {% assign skip_basics = 'image,profiles,location' | split: ',' %}
+
   {% for content in data[1] %}
-    {%
-      if (content[1] == "") or (skip_basics contains
-      content[0])
-    %}
+    {% if content[1] == "" or skip_basics contains content[0] %}
       {% continue %}
     {% endif %}
 
@@ -24,5 +22,18 @@
         {% endif %}
       </td>
     </tr>
+  {% endfor %}
+
+  {% for profile in data[1].profiles %}
+    {% if profile.url and profile.url != "" %}
+      <tr>
+        <td class="p-1 pr-2 font-weight-bold">
+          <b>{{ profile.network }}</b>
+        </td>
+        <td class="p-1 pl-2 font-weight-light text">
+          <a href="{{ profile.url }}" target="_blank" rel="noopener noreferrer">{{ profile.username }}</a>
+        </td>
+      </tr>
+    {% endif %}
   {% endfor %}
 </table>

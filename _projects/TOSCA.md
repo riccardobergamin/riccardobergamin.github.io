@@ -11,35 +11,35 @@ github: https://github.com/caravagnalab/TOSCA
 
 ## Overview
 
-Cancer evolution is shaped by genetic alterations that accumulate over years of tumour growth and treatment. While genome sequencing can identify the mutations present in a tumour, it generally cannot determine when those alterations arose, making it difficult to distinguish pre-existing resistance from adaptations acquired during therapy.
+Genome sequencing provides a record of the genetic alterations accumulated during tumour evolution, but reconstructing when these alterations arose remains a major challenge. Establishing their timing relative to treatment is particularly important for understanding the origin of therapeutic resistance.
 
-TOSCA (Timing of Somatic Events in Cancer) is a Bayesian framework that reconstructs the timing of clonal expansions in individual patients using longitudinal whole-genome sequencing data.
+TOSCA (Timing of Somatic Events in Cancer) is a Bayesian framework designed to reconstruct the evolutionary history of individual tumours from longitudinal whole-genome sequencing data.
 
 ## Approach
 
-TOSCA combines longitudinal genomic data with treatment history and multiple molecular clocks derived from somatic mutations to probabilistically map genomic events onto the clinical timeline of a patient.
+TOSCA models cancer evolution as a stochastic process, integrating longitudinal whole-genome sequencing data, treatment history, and multiple molecular clocks derived from somatic mutations within a Bayesian inference framework.
 
-The framework models cancer evolution as a stochastic process and reconstructs the temporal order of different somatic events, including copy-number alterations, whole-genome doubling, and point mutations. It also accounts for tumour dormancy and treatment-associated evolutionary dynamics.
+The model reconstructs the timing of clonal expansions and somatic events, including copy-number alterations, whole-genome doubling, and point mutations, accounting for tumour dormancy and treatment-associated evolutionary dynamics.
 
 ## Key findings
 
 TOSCA was validated by recovering established developmental dynamics in childhood neuroblastoma, including the early acquisition of aneuploidy during embryogenesis followed by the accumulation of segmental chromosomal alterations.
 
-We further applied the framework to haematological and solid malignancies exposed to chemotherapy, immunotherapy, and stem-cell transplantation. Across these settings, TOSCA reconstructed the timing of clonal expansions associated with copy-number and point mutations.
+We further applied the framework to haematological and solid malignancies exposed to chemotherapy, immunotherapy, and stem-cell transplantation, reconstructing the timing of clonal expansions associated with copy-number alterations and point mutations.
 
-Importantly, TOSCA distinguished resistant clones that predated treatment from those that emerged afterwards, providing a way to determine the temporal relationship between tumour evolution and therapy.
+Across these settings, TOSCA distinguished resistant clones that predated treatment from those that emerged afterwards.
 
 ## Impact
 
-By linking evolutionary histories to treatment records, TOSCA provides a framework for studying cancer evolution and the origin of therapeutic resistance at the level of individual patients.
-
-The framework enables genomic alterations to be placed within their temporal and clinical context, providing a quantitative approach to understanding how treatment shapes cancer evolution.
+By linking tumour evolutionary histories to clinical timelines, TOSCA provides a quantitative framework for investigating how treatment shapes cancer evolution and the emergence of therapeutic resistance in individual patients.
 
 ## My contribution
 
 **Joint first author**
 
-Framework development · Bayesian modelling · Mathematical modelling · Computational cancer evolution
+I developed the mathematical and Bayesian modelling framework, implemented the computational methods, and applied them to longitudinal genomic data to reconstruct tumour evolutionary histories.
+
+Mathematical modelling · Bayesian inference · Stochastic modelling · Data analytics · Scientific software development
 
 ## Code & repository
 

@@ -2,19 +2,13 @@
 layout: page
 permalink: /publications/
 title: publications
-description: A list of publications, updated regularly.
+description: Selected scientific publications in computational genomics and theoretical physics.
 nav: true
 nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --query @*[selected=true] %}
 
 </div>

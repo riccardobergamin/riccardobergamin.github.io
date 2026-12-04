@@ -10,17 +10,17 @@ related_publications: false
 
 ## Overview
 
-Cancer genomes are shaped by evolutionary processes linking mutagenesis, clonal selection, spatial growth, and treatment response. However, benchmarking strategies for tumour genomic analysis often lack a controlled evolutionary ground truth.
+Cancer genomes reflect the interplay between mutagenesis, clonal selection, spatial growth, and treatment response. Evaluating the accuracy of genomic analysis methods is challenging because the evolutionary history underlying real tumour sequencing data is generally unknown.
 
-SCOUT is a large-scale synthetic whole-genome sequencing resource designed to benchmark tumour genomic analysis and evolutionary inference under controlled evolutionary ground truth.
+SCOUT is a large-scale synthetic whole-genome sequencing resource designed to benchmark tumour genomic analysis and evolutionary inference against known evolutionary histories.
 
 The resource comprises more than 200 synthetic tumour samples and recapitulates key features of solid and haematological malignancies, including driver mutations, chromosomal instability, complex mutational processes, intratumour heterogeneity, spatial sampling, and treatment-associated evolutionary dynamics.
 
 ## Approach
 
-SCOUT uses synthetic tumour and matched-normal whole-genome sequencing data with longitudinal and multi-region sampling to provide a controlled ground truth for evaluating genomic analysis methods.
+SCOUT provides synthetic tumour and matched-normal whole-genome sequencing data across evolutionary scenarios incorporating longitudinal and multi-region sampling.
 
-We used SCOUT to benchmark widely used approaches for somatic variant detection, copy-number analysis, mutational signature inference, and tumour evolutionary inference.
+We used these datasets to evaluate widely used methods for somatic variant detection, copy-number analysis, mutational signature inference, and tumour evolutionary inference.
 
 ## Key findings
 
@@ -32,15 +32,15 @@ Tumour purity consistently had a stronger effect on inference accuracy than sequ
 
 ## Impact
 
-SCOUT establishes evolutionary ground truth as a prerequisite for reproducible benchmarking and interpretation of whole-genome sequencing data in cancer genomics.
-
-The resource provides a controlled framework for evaluating computational methods under realistic evolutionary scenarios that are difficult to reproduce in real tumour datasets.
+SCOUT provides a reproducible benchmarking resource for assessing the accuracy and robustness of genomic analysis methods across complex evolutionary scenarios. It enables systematic investigations of how biological complexity and sampling strategies affect the reliability of genomic and evolutionary inference.
 
 ## My contribution
 
 **Joint last author**
 
-Co-supervision of SCOUT development · Cancer evolution · Computational benchmarking · Evolutionary inference
+I co-led the project, supervising the development of the synthetic genomic resource, guiding the design of evolutionary scenarios and benchmarking strategies, and contributing to the interpretation of results.
+
+Scientific leadership · Team coordination · Research supervision · Computational benchmarking · Evolutionary modelling
 
 ## Resource & documentation
 
@@ -54,6 +54,6 @@ The SCOUT resource and documentation are available through the ProCESS project:
 
 [View preprint ↗](https://www.biorxiv.org/content/10.64898/2026.06.09.731105v1)
 
-Publication status
+## Publication status
 
 Manuscript under review at *Nature Communications*.

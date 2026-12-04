@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Selected projects in mathematical modeling, probabilistic inference, and applied data science across football analytics and computational genomics.
+description: Selected data science projects across football analytics and computational genomics.
 nav: true
 nav_order: 3
 display_categories: [football-analytics, cancer-evolution]
