@@ -1,6 +1,6 @@
 # Personal Website & Portfolio
 
-[![Personal Portfolio](assets/img/portfolio-banner.png)](https://riccardobergamin.github.io/)
+![Personal Portfolio](assets/img/portfolio-banner.png)
 
 Personal website and portfolio of Riccardo Bergamin, Data Scientist with a PhD in Theoretical Particle Physics and experience in mathematical modelling, Bayesian inference, machine learning, and data analytics.
 
