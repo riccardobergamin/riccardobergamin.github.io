@@ -24,11 +24,11 @@ The association between ganciclovir exposure and HLA-loss relapse was subsequent
 
 ## Key findings
 
-In 9 of 12 cases, the HLA-loss clone originated early after allo-HCT, indicating that immune-escape variants predominantly emerge during the early post-transplant period.
+In 9 of 12 cases, the **HLA-loss clone originated early after allo-HCT**, indicating that immune-escape variants predominantly emerge during the early post-transplant period.
 
-A distinctive C>A mutational signature was identified in HLA-loss clones and linked to exposure to the antiviral drug ganciclovir.
+A distinctive **C>A mutational signature** was identified in HLA-loss clones and linked to exposure to the antiviral drug **ganciclovir**.
 
-Mechanistic analyses showed that ganciclovir-induced DNA damage promotes repair through the homologous recombination pathway, favouring the emergence of HLA-loss clones.
+Mechanistic analyses showed that ganciclovir-induced DNA damage promotes repair through the **homologous recombination** pathway, favouring the emergence of HLA-loss clones.
 
 The association between ganciclovir exposure and HLA-loss relapse was validated in three independent clinical cohorts.
 
@@ -42,7 +42,7 @@ This work identifies a mechanism through which concomitant therapies can shape c
 
 I analysed longitudinal whole-genome sequencing data and developed Bayesian models to reconstruct the evolutionary history and timing of HLA-loss clones.
 
-Data analytics · Mathematical modelling · Bayesian inference · Computational genomics
+Clonal evolution analysis · Mathematical modelling · Bayesian inference · Computational genomics
 
 ## Related work
 
@@ -53,9 +53,6 @@ Data analytics · Mathematical modelling · Bayesian inference · Computational 
 ## Publication status
 
 Manuscript under review at the *New England Journal of Medicine*.
-
-
-
 
 
 

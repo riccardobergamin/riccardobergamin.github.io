@@ -26,11 +26,11 @@ Transcriptomic and chromatin-accessibility data were further integrated to inves
 
 ## Key findings
 
-CD49d-positive and CD49d-negative cells shared genetic lineages, indicating that distinct phenotypic states can coexist within the same evolutionary lineages.
+**CD49d-positive and CD49d-negative cells shared genetic lineages**, indicating that distinct phenotypic states can coexist within the same evolutionary lineages.
 
-CD49d expression was associated with a median fitness advantage of 0.36, while switching rates varied by orders of magnitude among coexisting clones. Similar phenotypic trajectories could therefore arise from distinct combinations of clonal selection and cellular plasticity.
+CD49d expression was associated with a **median fitness advantage of 0.36**, while switching rates varied by orders of magnitude among coexisting clones. Similar phenotypic trajectories could therefore arise from distinct combinations of clonal selection and cellular plasticity.
 
-Transcriptomic and chromatin-accessibility analyses identified a highly localised regulatory programme centred on ITGA4.
+Transcriptomic and chromatin-accessibility analyses identified a **highly localised regulatory programme centred on ITGA4**.
 
 ## Impact
 
@@ -42,13 +42,13 @@ PEPI enables the quantitative dissection of genetic and non-genetic contribution
 
 I developed the population modelling and Bayesian inference framework, implemented the computational methods, and analysed longitudinal genomic data to investigate the interplay between clonal selection and phenotypic plasticity.
 
-Mathematical modelling · Bayesian inference · Data analytics · Multi-omics data analysis · Scientific software development
+Mathematical modelling · Bayesian inference · Population modelling · Multi-omics data analysis · Scientific software development
 
 ## Related work
 
 **ASH Abstract**
 
-[View abstract ↗](https://www.sciencedirect.com/science/article/pii/S0006497125048475)
+[ASH abstract](https://www.sciencedirect.com/science/article/pii/S0006497125048475)
 
 ## Code & repository
 

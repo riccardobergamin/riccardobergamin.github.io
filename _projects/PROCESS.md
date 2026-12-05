@@ -24,11 +24,11 @@ We used these datasets to evaluate widely used methods for somatic variant detec
 
 ## Key findings
 
-Performance deteriorated in low-purity, highly subclonal, and structurally complex tumours across multiple analytical tasks.
+**Performance deteriorated in low-purity, highly subclonal, and structurally complex tumours** across multiple analytical tasks.
 
-Spatial sampling bias and hypermutation generated spurious evolutionary signals that could confound the interpretation of tumour evolution.
+**Spatial sampling bias and hypermutation generated spurious evolutionary signals** that could confound the interpretation of tumour evolution.
 
-Tumour purity consistently had a stronger effect on inference accuracy than sequencing depth, highlighting the importance of evolutionary and biological complexity when evaluating genomic analysis methods.
+**Tumour purity consistently had a stronger effect on inference accuracy than sequencing depth**, highlighting the importance of evolutionary and biological complexity when evaluating genomic analysis methods.
 
 ## Impact
 
@@ -52,7 +52,7 @@ The SCOUT resource and documentation are available through the ProCESS project:
 
 **Preprint — 2026**
 
-[View preprint ↗](https://www.biorxiv.org/content/10.64898/2026.06.09.731105v1)
+[bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.06.09.731105v1)
 
 ## Publication status
 

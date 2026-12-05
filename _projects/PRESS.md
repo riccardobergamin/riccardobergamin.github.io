@@ -37,15 +37,15 @@ The framework estimates two complementary quantities: **possession-loss hazard**
 
 ## Methodological contributions
 
-PRESS investigates a physics-based formulation of **ball-drive risk**, modelling the probability of losing possession through the relative movement and interception capabilities of defenders and the ball carrier.
+**Ball-drive risk.** A physics-based formulation that models the probability of losing possession through the relative movement and interception capabilities of defenders and the ball carrier.
 
-The framework also develops a competing-risks formulation of **Ball Carrier Open Space (BCOS)**, providing a probabilistic representation of the space potentially accessible to the carrier under defensive opposition. Physics-derived features are incorporated into statistical models of action selection, pass destination choice, and possession outcomes.
+**Ball Carrier Open Space (BCOS).** A competing-risks formulation that provides a probabilistic representation of the space potentially accessible to the carrier under defensive opposition.
 
-Pass destination is modelled with a multinomial gradient-boosted tree.
+**Decision models.** Physics-derived features are incorporated into statistical models of action selection, pass destination choice, and possession outcomes. A multinomial gradient-boosted tree model is explored for the pass destination choice task.
 
-A further component is the interpretation of possession-loss risk through **discrete-time survival analysis**. PRESS uses possession half-life to define interpretable difficulty bands and examines how hazard evolves throughout observed possessions.
+**Hazard and difficulty bands.** Possession-loss risk is interpreted through **discrete-time survival analysis**. PRESS uses possession half-life to define interpretable difficulty bands and examines how hazard evolves throughout observed possessions.
 
-xLoss is computed modularly by composing the hazard with a residual-risk component, which estimates the probability that the individual possession eventually ends in a loss after a successful one-second carry.
+**Modular xLoss.** xLoss is computed by composing the hazard with a residual-risk component, which estimates the probability that the individual possession eventually ends in a loss after a successful one-second carry.
 
 Individual components are evaluated through dedicated benchmarks, with comparisons to existing football analytics approaches whenever feasible.
 

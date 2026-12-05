@@ -23,11 +23,11 @@ The model reconstructs the timing of clonal expansions and somatic events, inclu
 
 ## Key findings
 
-TOSCA was validated by recovering established developmental dynamics in childhood neuroblastoma, including the early acquisition of aneuploidy during embryogenesis followed by the accumulation of segmental chromosomal alterations.
+TOSCA was validated by **recovering established developmental dynamics in childhood neuroblastoma**, including the early acquisition of aneuploidy during embryogenesis followed by the accumulation of segmental chromosomal alterations.
 
 We further applied the framework to haematological and solid malignancies exposed to chemotherapy, immunotherapy, and stem-cell transplantation, reconstructing the timing of clonal expansions associated with copy-number alterations and point mutations.
 
-Across these settings, TOSCA distinguished resistant clones that predated treatment from those that emerged afterwards.
+Across these settings, TOSCA **distinguished resistant clones that predated treatment from those that emerged afterwards**.
 
 ## Impact
 
@@ -39,7 +39,7 @@ By linking tumour evolutionary histories to clinical timelines, TOSCA provides a
 
 I developed the mathematical and Bayesian modelling framework, implemented the computational methods, and applied them to longitudinal genomic data to reconstruct tumour evolutionary histories.
 
-Mathematical modelling · Bayesian inference · Stochastic modelling · Data analytics · Scientific software development
+Mathematical modelling · Bayesian inference · Stochastic modelling · Computational genomics · Scientific software development
 
 ## Code & repository
 

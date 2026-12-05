@@ -22,7 +22,7 @@ Genomic and transcriptomic profiles were compared with the molecular landscape o
 
 ## Key findings
 
-The organoid biobank recapitulates the genomic and transcriptomic landscape of colorectal cancer across models derived from primary and metastatic lesions.
+The organoid biobank **recapitulates the genomic and transcriptomic landscape of colorectal cancer** across models derived from primary and metastatic lesions.
 
 ## Impact
 
@@ -34,7 +34,7 @@ The biobank provides a molecularly characterised and clinically relevant resourc
 
 I performed genomic data analysis to characterise the molecular landscape of the organoid models and reconstruct their evolutionary relationships.
 
-Data analytics · Computational genomics · Whole-genome sequencing analysis · Cancer evolution
+Computational genomics · Whole-genome sequencing analysis · Cancer evolution
 
 ## Funding
 
